@@ -1,50 +1,32 @@
-# SigmaOS-SigmaOS-alertmanager Component Wiki
+# SigmaOS-alertmanager Component Wiki
 
-## Overview
-SigmaOS-SigmaOS-alertmanager provides GitHub description is a placeholder; component scope remains unclassified. for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+GitHub description is a placeholder; component scope remains unclassified
 
-## Principles
-- Single Responsibility
-- SigmaOS-alertmanager Abstraction
-- Fail-Fast on SigmaOS-alertmanager Initialization Errors
-- Deterministic SigmaOS-alertmanager Setup
-- Clear Abstraction Over SigmaOS-alertmanager APIs
-- Composition over Inheritance for SigmaOS-alertmanager extensions
+## Component contract
 
-## Architecture
-SigmaOS-SigmaOS-alertmanager follows a SigmaOS-alertmanager pattern:
-- **SigmaOS-alertmanager Core**: Provides SigmaOS-alertmanager support, SigmaOS-alertmanager management, and SigmaOS-alertmanager tracking
-- **Management**: Supports SigmaOS-alertmanager management, SigmaOS-alertmanager configuration, and SigmaOS-alertmanager lifecycle
-- **Tracking**: Supports SigmaOS-alertmanager status, SigmaOS-alertmanager tracking, and SigmaOS-alertmanager lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-alertmanager configurations or unsupported SigmaOS-alertmanager types
+- **Provides:** component
+- **Maturity:** Implemented
+- **Language:** rust
 
-## API
-The component provides the following public APIs:
--  - Manage a SigmaOS-alertmanager by given configuration
--  - Register a SigmaOS-alertmanager by given name
--  - Get SigmaOS-alertmanager status and SigmaOS-alertmanager availability
--  - Track SigmaOS-alertmanager management and SigmaOS-alertmanager tracking
-- Error types for SigmaOS-alertmanager failure scenarios or unsupported SigmaOS-alertmanager types
+## Engineering principles
 
-## Test Structure (Arrange-Act-ASSERT)
-All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-alertmanager configuration
-2. **Act**: Execute the code under test (SigmaOS-alertmanager init, SigmaOS-alertmanager management)
-3. **Assert**: Verify the expected SigmaOS-alertmanager results
+SigmaOS components follow fleet-wide rules: single responsibility,
+fail-fast errors, secure defaults, SOLID/GRASP, DRY/KISS/YAGNI,
+AAA + FIRST testing, SigmaOS identity only, GPL-3.0-or-later, and
+`#![forbid(unsafe_code)]` outside kernel/driver modules.
 
-Example:
+## Development & verification
 
+- Run the build/test/lint gates documented in `AGENTS.md` and `README.md`
+  before committing (e.g. `cargo build`, `cargo test`,
+  `cargo clippy -- -D warnings`, `cargo fmt --check` for Rust crates).
+- Agents must read `.agents/skills/sigmaos-alertmanager-maintenance/SKILL.md` before changing code, tests, manifests, or docs.
 
-## Development
-- Follows Rust best practices with 
-- SigmaOS-alertmanager initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-alertmanager failure scenarios
-- Unit tests provided for SigmaOS-alertmanager management and configuration
-- Integration tests for full SigmaOS-alertmanager system with actual SigmaOS-alertmanager integration
+## See Also
 
-## TODO
-- Add support for additional SigmaOS-alertmanager types
-- Expand SigmaOS-alertmanager capabilities (SigmaOS-alertmanager features, SigmaOS-alertmanager configurations, SigmaOS-alertmanager tracking)
-- Add lifecycle features (SigmaOS-alertmanager tracking, SigmaOS-alertmanager lifecycle, SigmaOS-alertmanager propagation)
-- Create integration tests with actual SigmaOS-alertmanager systems and SigmaOS-alertmanager integration
-- Implement SigmaOS-alertmanager persistence and SigmaOS-alertmanager state management
+- [Home](Home.md)
+- [SigmaOS connector](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet registry and hub
+
+---
+
+*This page summarizes registry metadata; implementation status is established from the component repository's source, CI, and release evidence.*

@@ -1,6 +1,6 @@
 ---
 name: sigmaos-alertmanager-maintenance
-description: Maintain SigmaOS-alertmanager (system): GitHub description is a placeholder; component scope remains unclassified.
+description: "Maintain SigmaOS-alertmanager (system): GitHub description is a placeholder; component scope remains unclassified."
 ---
 
 # SigmaOS-alertmanager Maintenance & Parity Skill

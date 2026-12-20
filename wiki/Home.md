@@ -1,6 +1,6 @@
 # SigmaOS-alertmanager
 
-GitHub description is a placeholder; component scope remains unclassified.
+Alert/notification registry for SigmaOS — register, query, and report keyed alerts with a persistent store.
 
 ## Overview
 

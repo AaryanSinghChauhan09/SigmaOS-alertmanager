@@ -1,6 +1,6 @@
 # SigmaOS-alertmanager Component Wiki
 
-GitHub description is a placeholder; component scope remains unclassified
+Scaffold stub — consolidated into SigmaOS-alerting
 
 ## Component contract
 

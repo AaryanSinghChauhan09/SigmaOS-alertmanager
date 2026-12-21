@@ -1,6 +1,6 @@
 # SigmaOS-alertmanager
 
-- **Description:** GitHub description is a placeholder; component scope remains unclassified.
+- **Description:** Scaffold stub — consolidated into SigmaOS-alerting
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~327 non-empty LOC
 - **Tests:** `tests/` present

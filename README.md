@@ -6,6 +6,12 @@
 - **Tests:** `tests/` present
 - **Provides:** `component`
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-alerting`
+
+Generated scaffold stub; working implementation already exists in SigmaOS-alerting. Repo archived (reversible via unarchive).
+
 ## CLI
 
 ```

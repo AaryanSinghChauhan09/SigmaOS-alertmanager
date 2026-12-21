@@ -4,7 +4,7 @@ Scaffold stub — consolidated into SigmaOS-alerting
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-alertmanager`
 - **Maturity:** Implemented
 - **Language:** rust
 

@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Alert/notification registry for SigmaOS — register, query, and report keyed alerts with a persistent store.
+- **Description:** Scaffold stub — consolidated into SigmaOS-alerting
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-alertmanager` · Version `0.1.0` · Kind `debugging` · Category `Debugging`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
